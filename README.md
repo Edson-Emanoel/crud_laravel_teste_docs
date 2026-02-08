@@ -1,0 +1,1 @@
+<img src="./public/image.png" alt="Pagina Principal" width="400" />
